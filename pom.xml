@@ -13,9 +13,9 @@
     <relativePath/> </parent>
 
   <groupId>com.proyecto</groupId>
-  <artifactId>SprinRahipWebAppFinal</artifactId>
+  <artifactId>spring-rahip-web-app</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  <packaging>war</packaging> <name>SpringRahipWebFinal</name>
+  <packaging>war</packaging> <name>spring-rahip-web-app</name>
   <description>Demo project for Spring Boot</description>
 
   <properties>
